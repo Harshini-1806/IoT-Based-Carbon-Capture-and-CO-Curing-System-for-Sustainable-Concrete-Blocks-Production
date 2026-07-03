@@ -1,0 +1,2 @@
+# IoT-Based-Carbon-Capture-and-CO-Curing-System-for-Sustainable-Concrete-Blocks-Production
+Developed an IoT-enabled system that captures carbon dioxide (CO₂) emissions from industrial sources and utilizes the captured CO₂ for curing concrete. The system continuously monitors CO₂ concentration and curing conditions using sensors, enabling efficient carbon utilization while improving concrete strength and reducing greenhouse gas emissions.
